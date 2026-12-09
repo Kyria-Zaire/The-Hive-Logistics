@@ -1,5 +1,5 @@
 # THE HIVE LOGISTICS — Frontend (`apps/web`)
 
-Socle Next.js 16 (App Router) pour la vitrine. La page d’accueil produit n’est pas implémentée dans le ticket foundation.
+Site vitrine en Next.js 16 (App Router) : accueil, services, à propos, contact/devis et pages légales. Les formulaires passent par des Server Actions (`src/app/actions/`) qui appellent l’API (`src/lib/api/client.ts`).
 
 **Installation et démarrage :** voir [docs/development/LOCAL-SETUP.md](../../docs/development/LOCAL-SETUP.md).

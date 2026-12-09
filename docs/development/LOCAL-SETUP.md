@@ -1,6 +1,6 @@
 # Environnement local — THE HIVE LOGISTICS
 
-Socle foundation (THL-FOUNDATION-001A) : health checks, PostgreSQL DEV, Next.js minimal.
+Environnement de développement de la V1 : site Next.js, API FastAPI, worker de notifications, PostgreSQL DEV.
 
 ## Prérequis
 
@@ -62,7 +62,7 @@ pnpm install
 pnpm web:dev
 ```
 
-Page `/` : écran technique minimal (pas la maquette UX).
+Site complet sur http://localhost:3000. Les formulaires exigent l'API, la base et une clé Turnstile DEV (voir `docs/demo/README.md`).
 
 ## Commandes racine
 
